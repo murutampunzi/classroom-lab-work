@@ -12,7 +12,7 @@ let students = [];
 
 // Lab 2: GET / showing a welcome heading
 app.get('/', (req, res) => {
-  res.send('<h1>Welcome to CS80543 Backend Development Lab</h1>');
+  res.send('<h1>Welcome to CS80543 Backend Development Lab</h1><p>Express server running.</p>');
 });
 
 // Lab 2: GET /about with a paragraph about you
